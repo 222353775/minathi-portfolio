@@ -280,7 +280,6 @@ function Portfolio() {
         <Section id="contact" eyebrow="Contact" title="Let's build something together">
           <div className="grid gap-4 sm:grid-cols-2">
             <ContactCard icon={Mail} label="Email" value="sheziminathi27@gmail.com" href="mailto:sheziminathi27@gmail.com" />
-            <ContactCard icon={Phone} label="Phone" value="063 317 5766" href="tel:+27633175766" />
             <ContactCard icon={Linkedin} label="LinkedIn" value="minathi-shezi" href="https://www.linkedin.com/in/minathi-shezi-417509260" />
             <ContactCard icon={Github} label="GitHub" value="222353775" href="https://github.com/222353775" />
           </div>
